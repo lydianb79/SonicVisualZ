@@ -54,5 +54,5 @@ build/SonicVisualZ.app/Contents/MacOS/SonicVisualZ --snapshot /tmp/snaps --frame
 ## Releasing
 
 `./release.sh 1.0.0` builds a universal app signed with your Developer ID certificate and zips
-it into `dist/`. It also notarizes when a `notarytool` keychain profile named `SonicVisualZ`
+it into a disk image and a zip in `dist/`. It also notarizes when a `notarytool` keychain profile named `notary`
 exists (see the comment at the top of the script).
